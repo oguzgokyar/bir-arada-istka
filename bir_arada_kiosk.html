@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Bir Arada: Hafızadan Geleceğe | İnteraktif Kiosk Terminali</title>
+    <title>Aydos Kreatif Lab: Yaratıcı Endüstrilere Açılan Kapı | İnteraktif Kiosk Terminali</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -323,7 +323,7 @@
                 min-height: 280px !important;
             }
 
-            /* Grid Screens: Dijital Eserler, Genç Tasarımlar, Sanat Topluluğu, Koleksiyon */
+            /* Grid Screens: Dijital Üretimler, Genç Tasarımlar, Sanat Topluluğu, Koleksiyon */
             #screen-sanat .grid,
             #screen-tasarimlar .grid,
             #screen-topluluk .grid,
@@ -415,39 +415,42 @@
     <!-- TOP BAR -->
     <header class="h-20 bg-dark-950/90 border-b border-white/10 px-8 flex items-center justify-between shrink-0 z-30">
         <div class="flex items-center gap-4">
-            <div style="width: 66px; height: 66px;" class="rounded-2xl overflow-hidden border border-cyan-500/60 shadow-xl shadow-cyan-500/30 shrink-0 bg-dark-950 flex items-center justify-center p-0.5 glow-cyan">
-                <img src="gorseller/logo.png?v=20261105v4" alt="Bir Arada Proje Logosu" class="w-full h-full object-contain scale-120">
+            <div style="width: 66px; height: 66px;" class="logo-container rounded-2xl overflow-hidden border border-cyan-500/60 shadow-xl shadow-cyan-500/30 shrink-0 bg-dark-950 flex items-center justify-center p-0.5 glow-cyan">
+                <img src="gorseller/logo.png?v=20261202v1" alt="Aydos Kreatif Lab Proje Logosu" class="w-full h-full object-contain scale-120">
             </div>
             <div>
-                <div class="flex items-center gap-2.5">
-                    <h1 class="text-lg font-extrabold tracking-tight text-white">BİR ARADA</h1>
-                    <span class="text-xs font-mono text-cyan-400">/ HAFIZADAN GELECEĞE</span>
+                <div class="flex items-center gap-2.5 flex-wrap">
+                    <h1 class="text-lg font-extrabold tracking-tight text-white">AYDOS KREATİF LAB</h1>
+                    <span class="text-xs font-mono text-cyan-400">/ YARATICI ENDÜSTRİLERE AÇILAN KAPI</span>
                     <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-white/5 border border-white/10 text-slate-300">İSTKA 2026</span>
                     <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-amber-500/10 border border-amber-500/30 text-amber-400">Sultanbeyli Belediyesi</span>
+                    <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-cyan-500/10 border border-cyan-500/30 text-cyan-300">18 ay</span>
                 </div>
                 <p class="text-xs text-slate-400 mt-0.5 font-light">
-                    Aydos Kalesi Kültürel Mirası • Yeni Medya, Dijital Sanat ve Prototipleme Ekosistemi
+                    İSTKA 2026 Yaratıcı Ekonominin Güçlendirilmesi Mali Destek Programı • 3 Ortak & 4 İştirakçi (10 İş Birliği)
                 </p>
             </div>
         </div>
 
-        <!-- 6 Exact Verified Output Counters -->
-        <div class="flex items-center gap-6">
-            <div class="hidden lg:flex items-center gap-3 bg-dark-900/90 px-4 py-2 rounded-xl border border-white/5 text-xs font-semibold">
-                <span class="text-slate-300"><strong class="text-cyan-400">24</strong> Dijital Eser</span>
+        <!-- Verified KPI Bar (Başvuru Formu 02 Aralık 2026) -->
+        <div class="flex items-center gap-4">
+            <div class="hidden lg:flex items-center gap-2.5 bg-dark-900/90 px-4 py-2 rounded-xl border border-white/5 text-xs font-semibold stat-pills">
+                <span class="text-slate-300"><strong class="text-cyan-400">120</strong> Genç</span>
                 <span class="text-slate-600">•</span>
-                <span class="text-slate-300"><strong class="text-amber-400">300</strong> Tasarım</span>
+                <span class="text-slate-300"><strong class="text-amber-400">216</strong> Saat Eğitim</span>
                 <span class="text-slate-600">•</span>
-                <span class="text-slate-300"><strong class="text-cyan-400">160</strong> Prototip</span>
+                <span class="text-slate-300"><strong class="text-cyan-400">80</strong> Ürün/Prototip</span>
                 <span class="text-slate-600">•</span>
-                <span class="text-slate-300"><strong class="text-amber-400">60</strong> Lisans</span>
+                <span class="text-slate-300"><strong class="text-amber-400">25</strong> Lisanslı Eser</span>
                 <span class="text-slate-600">•</span>
-                <span class="text-slate-300"><strong class="text-cyan-400">20</strong> Desen</span>
+                <span class="text-slate-300"><strong class="text-cyan-400">8</strong> İstihdam</span>
             </div>
 
-            <div class="text-right">
+            <a href="bir_arada_tanitim.html" class="px-3.5 py-2 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-500/40 text-cyan-300 text-xs font-bold transition whitespace-nowrap">Tanıtım Sayfası</a>
+
+            <div class="text-right clock-box">
                 <div id="live-time" class="text-base font-extrabold text-white font-mono tracking-wider">12:00:00</div>
-                <div id="live-date" class="text-[11px] text-slate-400">5 Kasım 2026</div>
+                <div id="live-date" class="text-[11px] text-slate-400">02 Aralık 2026</div>
             </div>
 
             <button onclick="switchKioskScreen('mekanlar')" class="w-10 h-10 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-slate-300 flex items-center justify-center transition active:scale-95">
@@ -525,10 +528,10 @@
                         </div>
                         <h2 class="text-xl font-extrabold text-white tracking-tight">Yeni Medya Eğitim ve Üretim Merkezi Kat Planı (Temsilidir)</h2>
                     </div>
-                    <div class="text-xs font-mono text-slate-400 bg-white/5 px-3 py-1 rounded-lg border border-white/10">350 m² Toplam Alan • Temsili Şema</div>
+                    <div class="text-xs font-mono text-slate-400 bg-white/5 px-3 py-1 rounded-lg border border-white/10">5 Ana Birim + Ortak Alan • Temsili Şema</div>
                 </div>
 
-                <div class="flex-1 relative overflow-hidden rounded-xl border border-white/10 bg-white cursor-pointer flex items-center justify-center p-2" onclick="openOutputSplitModal('gorseller/ciktilar/merkez_krokisi.jpg', 'Yeni Medya Merkezi Kuş Bakışı 2B Krokisi (Temsilidir)', 'Tesisin 5 ana üretim ve eğitim odasını, duvar hatlarını, kapı açılış yönlerini ve tefriş yerleşimini gösteren temsili mimari kat planı. Yerinde uygulama koşullarına göre revize edilebilir.')">
+                <div class="flex-1 relative overflow-hidden rounded-xl border border-white/10 bg-white cursor-pointer flex items-center justify-center p-2" onclick="openOutputSplitModal('gorseller/ciktilar/merkez_krokisi.jpg', 'Yeni Medya Eğitim ve Üretim Merkezi Krokisi (Temsilidir)', 'Recep Tayyip Erdoğan Kültür-Sanat ve Spor Kompleksi içinde yer alan Proje Ofisi, Eğitim ve Seminer Sınıfı, Dijital Tasarım Laboratuvarı, Prototipleme Atölyesi, Montaj Odası ve Ses Stüdyosu ile mutfak/çay ocağı/WC ortak kullanım alanlarını gösteren temsili yerleşim planı.')">
                     <!-- Prominent Temsilidir Badge on Image -->
                     <div class="absolute top-4 left-4 bg-amber-500 text-slate-950 font-black px-3 py-1 rounded-lg text-xs tracking-wider shadow-xl flex items-center gap-1.5 z-20">
                         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
@@ -538,353 +541,361 @@
                 </div>
             </div>
 
-            <!-- Sağ: Krokideki 5 Bölgenin Teknik Özellikleri ve Temsilidir Uyarısı -->
+            <!-- Sağ: Krokideki Birimlerin ve Kalıcı Sergi Alanının Teknik Donanımı -->
             <div class="w-96 shrink-0 kiosk-panel p-5 flex flex-col justify-between overflow-y-auto pr-1">
                 <div>
                     <!-- Explicit Temsilidir Notice Box -->
-                    <div class="p-3 rounded-xl bg-amber-500/10 border border-amber-500/30 text-amber-200 text-xs font-medium leading-relaxed mb-4">
-                        ⚠️ <strong>Önemli Not:</strong> Bu mimari yerleşim krokisi <strong>temsilidir</strong>. Kesin mimari rölöve, statik ve tesisat koşullarına göre yerinde uygulama aşamasında revize edilebilir.
+                    <div class="p-2.5 rounded-xl bg-amber-500/10 border border-amber-500/30 text-amber-200 text-[11px] font-medium leading-relaxed mb-3">
+                        ⚠️ <strong>Önemli Not:</strong> Bu mimari yerleşim krokisi <strong>temsilidir</strong>. Kesin rölöve ve tesisat koşullarına göre uygulama aşamasında revize edilebilir.
                     </div>
 
-                    <h3 class="text-base font-extrabold text-white mb-1">Mekân Yerleşim Özeti</h3>
-                    <p class="text-xs text-slate-400 font-light mb-3">Temsili kat planında yer alan 5 bağımsız çalışma hacmi:</p>
+                    <h3 class="text-base font-extrabold text-white mb-1">Mekân & Donanım Özeti</h3>
+                    <p class="text-[11px] text-slate-400 font-light mb-2.5">Merkez bünyesindeki 5 birim ve Aydos Kalesi Kalıcı Sergi Alanı:</p>
 
-                    <div class="space-y-2.5">
-                        <div class="p-2.5 rounded-xl bg-white/5 border border-white/10">
+                    <div class="space-y-2">
+                        <div class="p-2 rounded-xl bg-white/5 border border-white/10">
                             <div class="flex items-center justify-between mb-0.5">
-                                <h4 class="text-xs font-bold text-cyan-400">1. Yapay Zekâ Sanat Atölyesi</h4>
-                                <span class="text-[10px] font-mono text-slate-400">70 m²</span>
+                                <h4 class="text-xs font-bold text-cyan-400">1. Dijital Tasarım Laboratuvarı</h4>
+                                <span class="text-[10px] font-mono text-slate-400">13 PC • 86&quot; Ekran</span>
                             </div>
-                            <p class="text-[11px] text-slate-300 font-light leading-snug">25 Workstation, VR takip çemberi, oyun ve 3D modelleme alanı.</p>
+                            <p class="text-[11px] text-slate-300 font-light leading-snug">13 yüksek performanslı PC (16 GB GPU, 32 GB RAM), 6 adet 2'li masa, 13 koltuk, 86&quot; etkileşimli ekran, fotogrametri sinema kamerası & drone, AR gözlüğü, NAS, UPS.</p>
                         </div>
 
-                        <div class="p-2.5 rounded-xl bg-white/5 border border-white/10">
+                        <div class="p-2 rounded-xl bg-white/5 border border-white/10">
                             <div class="flex items-center justify-between mb-0.5">
                                 <h4 class="text-xs font-bold text-amber-400">2. Prototipleme Atölyesi</h4>
-                                <span class="text-[10px] font-mono text-slate-400">60 m²</span>
+                                <span class="text-[10px] font-mono text-slate-400">4×3B Yazıcı • CNC</span>
                             </div>
-                            <p class="text-[11px] text-slate-300 font-light leading-snug">3D yazıcılar, lazer kesim tezgâhı, CNC ve montaj masası.</p>
+                            <p class="text-[11px] text-slate-300 font-light leading-snug">4 adet 3B yazıcı + 3B tarayıcı, 100×100 cm mini CNC, 55W CO₂ & 40W diyot lazer, mikro freze, plotter, termoform, süblimasyon yazıcı/pres, rozet makinesi, 2 kiosk (43&quot;/32&quot;), 2 dizüstü, VR & yarış simülatörü, 65&quot; ekran.</p>
                         </div>
 
-                        <div class="p-2.5 rounded-xl bg-white/5 border border-white/10">
+                        <div class="p-2 rounded-xl bg-white/5 border border-white/10">
                             <div class="flex items-center justify-between mb-0.5">
-                                <h4 class="text-xs font-bold text-purple-400">3. Montaj & Ses Stüdyosu</h4>
-                                <span class="text-[10px] font-mono text-slate-400">30 m²</span>
+                                <h4 class="text-xs font-bold text-purple-400">3. Montaj Odası ve Ses Stüdyosu</h4>
+                                <span class="text-[10px] font-mono text-slate-400">Kurgu PC • 4K</span>
                             </div>
-                            <p class="text-[11px] text-slate-300 font-light leading-snug">Akustik yüzer vokal kayıt kabini, Avid Pro Tools ve DaVinci Resolve masası.</p>
+                            <p class="text-[11px] text-slate-300 font-light leading-snug">Kurgu PC, 4K monitör, prodüksiyon masası, ses kartı, mikrofonlar, kulaklıklar, gimballi kamera, LED ışık, teleprompter, yeşil perde, ürün çekim çadırı.</p>
                         </div>
 
-                        <div class="p-2.5 rounded-xl bg-white/5 border border-white/10">
+                        <div class="p-2 rounded-xl bg-white/5 border border-white/10">
                             <div class="flex items-center justify-between mb-0.5">
-                                <h4 class="text-xs font-bold text-emerald-400">4. Seminer & Eğitim Salonu</h4>
-                                <span class="text-[10px] font-mono text-slate-400">45 m²</span>
+                                <h4 class="text-xs font-bold text-emerald-400">4. Eğitim ve Seminer Sınıfı</h4>
+                                <span class="text-[10px] font-mono text-slate-400">12 Masa • 24 Sandalye</span>
                             </div>
-                            <p class="text-[11px] text-slate-300 font-light leading-snug">Modüler oturma düzeni, lazer projeksiyon, akıllı tahta ve kritik alanı.</p>
+                            <p class="text-[11px] text-slate-300 font-light leading-snug">12 katlanır masa, 24 sandalye, kürsü, 86&quot; etkileşimli ekran, 2 yazı tahtası, 2 malzeme dolabı.</p>
                         </div>
 
-                        <div class="p-2.5 rounded-xl bg-white/5 border border-white/10">
+                        <div class="p-2 rounded-xl bg-white/5 border border-white/10">
                             <div class="flex items-center justify-between mb-0.5">
-                                <h4 class="text-xs font-bold text-slate-300">5. Proje Ofisi & Danışma</h4>
-                                <span class="text-[10px] font-mono text-slate-400">35 m²</span>
+                                <h4 class="text-xs font-bold text-slate-200">5. Proje Ofisi & Ortak Alanlar</h4>
+                                <span class="text-[10px] font-mono text-slate-400">5 Dizüstü • Mutfak/WC</span>
                             </div>
-                            <p class="text-[11px] text-slate-300 font-light leading-snug">İdari koordinasyon, karşılama bankosu ve mentör görüşme odası.</p>
+                            <p class="text-[11px] text-slate-300 font-light leading-snug">3 L masa, 3 koltuk, 6 kişilik toplantı masası, 4 kilitli dolap, 5 dizüstü, 1 yazıcı + mutfak/çay ocağı/WC.</p>
+                        </div>
+
+                        <div class="p-2 rounded-xl bg-cyan-500/5 border border-cyan-500/20">
+                            <div class="flex items-center justify-between mb-0.5">
+                                <h4 class="text-xs font-bold text-cyan-300">6. Aydos Kalesi Kalıcı Sergi Alanı</h4>
+                                <span class="text-[10px] font-mono text-cyan-400">50&quot; Kiosk • 3 VR</span>
+                            </div>
+                            <p class="text-[11px] text-slate-300 font-light leading-snug">Medya oynatıcı PC & hoparlör, hologram vitrin & fan, 50&quot; dokunmatik kiosk, 3 VR gözlük, 2 ziyaretçi tableti, 2 koleksiyon vitrini, 8 sergi kaidesi, dijital arşiv & 2.000 belge.</p>
                         </div>
                     </div>
                 </div>
 
-                <div class="pt-3 border-t border-white/10 text-[11px] text-slate-400 font-mono flex items-center justify-between">
+                <div class="pt-3 mt-2 border-t border-white/10 text-[11px] text-slate-400 font-mono flex items-center justify-between shrink-0">
                     <span>Recep Tayyip Erdoğan Kompleksi</span>
-                    <span class="text-cyan-400 font-bold">1. Kat (Temsili)</span>
+                    <span class="text-cyan-400 font-bold">Aydos Kreatif Lab</span>
                 </div>
             </div>
         </div>
 
-        <!-- SCREEN 3: 24 DİJİTAL ESER (OYUN, UYGULAMA, VR, 3D MODEL, MAPPING, AR, ENSTALASYON) -->
+        <!-- SCREEN 3: DİJİTAL ÜRETİMLER, EĞİTİM VE İŞ GÖLGELEME ÇIKTILARI -->
         <div id="screen-sanat" class="h-full flex flex-col gap-4 overflow-hidden hidden">
             <div class="flex items-center justify-between shrink-0">
                 <div>
-                    <h2 class="text-xl font-extrabold text-white tracking-tight">24 Dijital Eser ve Yazılım Varlığı</h2>
-                    <p class="text-xs text-slate-400 font-light">Dijital Oyunlar • Mobil Uygulama • VR Simülasyonu • 3D Modeller • Projeksiyon Mapping • AR Rekonstrüksiyon</p>
+                    <h2 class="text-xl font-extrabold text-white tracking-tight">Dijital Üretimler, Eğitim ve İş Gölgeleme Çıktıları</h2>
+                    <p class="text-xs text-slate-400 font-light">10 Eğitim / 216 Ders Saati • 2×7 Dk Dijital Hikâye & Enstalasyon • 1 AR Uygulaması (5 Yapı) • Aydos Dijital Arşivi (2.000 Belge)</p>
                 </div>
-                <span class="text-xs font-bold text-cyan-400 bg-cyan-500/10 border border-cyan-500/30 px-3 py-1 rounded-lg">24 Dijital Çıktı</span>
+                <span class="text-xs font-bold text-cyan-400 bg-cyan-500/10 border border-cyan-500/30 px-3 py-1 rounded-lg">12 Genç İş Gölgeleme (3 Alanda 4'er Kişi)</span>
             </div>
 
             <div class="flex-1 grid grid-cols-4 gap-4 overflow-hidden">
-                <!-- 1. Dijital Oyunlar -->
-                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/ciktilar/oyun_ekrani.jpg', '7 Aydos Dijital Oyunu', 'Yapay zekâ araçlarıyla geliştirilen 5–15 dakikalık oynanabilir mini strateji, keşif, simülasyon ve puzzle oyunları.')">
+                <!-- 1. Faaliyet 4.1: 2x7 dk Dijital Hikâye & Enstalasyon -->
+                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/05_Aydos_Kalesi_Kapali_Sergi_Salonu/kalici_dijital_sergi_mapping_1.jpg', '2×7 Dakikalık Dijital Hikâye & Enstalasyon (Faaliyet 4.1)', '4 gencin iş gölgeleme kapsamında uzman liderliğinde geliştirdiği, Aydos Kalesi tarihinden ilham alan her biri 7 dakika uzunluğunda 2 dijital hikâye ve Aydos Kalesi Kalıcı Sergi Alanı\'nda yer alacak sökülebilir enstalasyonlar.')">
                     <div class="img-box">
-                        <img src="gorseller/ciktilar/oyun_ekrani.jpg" alt="7 Dijital Oyun">
-                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-amber-400 font-bold border border-amber-500/30">7 Oyun</div>
+                        <img src="gorseller/05_Aydos_Kalesi_Kapali_Sergi_Salonu/kalici_dijital_sergi_mapping_1.jpg" alt="2x7 Dakikalık Dijital Hikâye">
+                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-amber-400 font-bold border border-amber-500/30">Faaliyet 4.1 • 2×7 Dk</div>
                     </div>
                     <div class="content-box">
-                        <h4 class="text-base font-extrabold text-white">7 Dijital Oyun</h4>
-                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">Kuşatma, Arkeolog ve Zaman Yolculuğu oynanabilir oyunları.</p>
+                        <h4 class="text-base font-extrabold text-white">2×7 Dk Dijital Hikâye</h4>
+                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">Işık, ses, hareket, projeksiyon ve hologram destekli 2 enstalasyon.</p>
                     </div>
                 </div>
 
-                <!-- 2. Mobil Uygulama -->
-                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/ciktilar/mobil_uygulama.jpg', 'Mobil Keşif Uygulaması', 'Aydos Kalesi ziyaretçileri için etkileşimli 3B harita, sesli rehber ve AR kamera modülü içeren mobil uygulama.')">
+                <!-- 2. Faaliyet 4.2: 1 AR Uygulaması (5 Yapı) -->
+                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/ciktilar/ar_kilise_rekonstruksiyon.jpg', '1 Artırılmış Gerçeklik (AR) Uygulaması (Faaliyet 4.2)', 'Aydos Kalesi\'ndeki 5 yapıyı — Kilise, Tahıl Ambarı, Yaşam Alanları, Kale Surları ve Su Sarnıçları — mobil cihazlarla 3B canlandıran etkileşimli artırılmış gerçeklik uygulaması.')">
                     <div class="img-box">
-                        <img src="gorseller/ciktilar/mobil_uygulama.jpg" alt="Mobil Uygulama">
-                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-cyan-400 font-bold border border-cyan-500/30">Mobil Yazılım</div>
+                        <img src="gorseller/ciktilar/ar_kilise_rekonstruksiyon.jpg" alt="1 AR Uygulaması 5 Yapı">
+                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-cyan-400 font-bold border border-cyan-500/30">Faaliyet 4.2 • 5 Yapı</div>
                     </div>
                     <div class="content-box">
-                        <h4 class="text-base font-extrabold text-white">Mobil Keşif Uygulaması</h4>
-                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">İnteraktif harita, sesli rehber ve AR modülü içeren yazılım.</p>
+                        <h4 class="text-base font-extrabold text-white">1 AR Uygulaması (5 Yapı)</h4>
+                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">Kilise, Tahıl Ambarı, Yaşam Alanları, Kale Surları, Su Sarnıçları.</p>
                     </div>
                 </div>
 
-                <!-- 3. VR Deneyimi -->
-                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/ciktilar/vr_deneyimi.jpg', 'Sanal Gerçeklik (VR) Simülasyonu', 'Ziyaretçilerin Aydos surlarında sanal olarak gezindiği birinci şahıs VR keşif ve etkileşim simülasyonu.')">
+                <!-- 3. Aydos Kalesi Dijital Arşivi (2.000 Belge) -->
+                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/ciktilar/dijital_arsiv_arayuzu.jpg', 'Aydos Kalesi Dijital Arşivi (2.000 Belge)', 'İstanbul İl Kültür ve Turizm Müdürlüğü danışmanlığıyla kalenin tarihî, mimari, arkeolojik ve görsel 2.000 belgesinin sayısallaştırılarak kiosk ve ortak üretime sunulduğu dijital arşiv.')">
                     <div class="img-box">
-                        <img src="gorseller/ciktilar/vr_deneyimi.jpg" alt="VR Deneyimi">
-                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-purple-400 font-bold border border-purple-500/30">VR Simülasyonu</div>
-                    </div>
-                    <div class="content-box">
-                        <h4 class="text-base font-extrabold text-white">VR Simülasyonu</h4>
-                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">Surlarda 360 derece gezinme ve sanal etkileşim deneyimi.</p>
-                    </div>
-                </div>
-
-                <!-- 4. 3D Mimari & Karakter Modelleri -->
-                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/ciktilar/3d_modeller.jpg', '3B Mimari ve Karakter Modelleri', 'Kalenin surları, kuleleri, tarihi karakterleri ve arkeolojik buluntularının wireframe ve 8K PBR kaplamalı dijital varlık kütüphanesi.')">
-                    <div class="img-box">
-                        <img src="gorseller/ciktilar/3d_modeller.jpg" alt="3B Modeller">
-                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-emerald-400 font-bold border border-emerald-500/30">3B Asset Kütüphanesi</div>
-                    </div>
-                    <div class="content-box">
-                        <h4 class="text-base font-extrabold text-white">3B Mimari & Varlıklar</h4>
-                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">Kalenin 8K PBR kaplamalı 3B model ve karakter arşivi.</p>
-                    </div>
-                </div>
-
-                <!-- 5. 8 Dijital Sanat Kompozisyonu -->
-                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/05_Aydos_Kalesi_Kapali_Sergi_Salonu/kalici_dijital_sergi_mapping_1.jpg', '8 Tematik Dijital Sanat Eseri', 'Kuşatmadan fethe Aydos tarihini canlandıran projeksiyon mapping, hologram ve çok kanallı ses kompozisyonları.')">
-                    <div class="img-box">
-                        <img src="gorseller/05_Aydos_Kalesi_Kapali_Sergi_Salonu/kalici_dijital_sergi_mapping_1.jpg" alt="8 Dijital Sanat">
-                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-cyan-400 font-bold border border-cyan-500/30">8 Eser</div>
-                    </div>
-                    <div class="content-box">
-                        <h4 class="text-base font-extrabold text-white">8 Tematik Dijital Sanat</h4>
-                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">Zorlu Bekleyiş'ten Fethe 8 projeksiyon mapping eseri.</p>
-                    </div>
-                </div>
-
-                <!-- 6. 5 AR Rekonstrüksiyon -->
-                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/ciktilar/ar_kilise_rekonstruksiyon.jpg', '5 AR Rekonstrüksiyon Eseri', 'Kalenin sur, kilise, sarnıç ve ambar kalıntıları üzerinde çalışan mobil 3B artırılmış gerçeklik tamamlama modelleri.')">
-                    <div class="img-box">
-                        <img src="gorseller/ciktilar/ar_kilise_rekonstruksiyon.jpg" alt="5 AR Rekonstrüksiyon">
-                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-amber-400 font-bold border border-amber-500/30">5 AR Noktası</div>
-                    </div>
-                    <div class="content-box">
-                        <h4 class="text-base font-extrabold text-white">5 AR Rekonstrüksiyon</h4>
-                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">Kilise, sarnıç, ambar ve surların 3B canlandırması.</p>
-                    </div>
-                </div>
-
-                <!-- 7. 4 Dijital Enstalasyon -->
-                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/06_Aydos_Kalesi_Acik_Hava_AR_ve_Enstalasyon/mekana_ozgu_dijital_enstalasyon_2.jpg', '4 Dijital Enstalasyon Eseri', 'Kalenin 4 noktasında taş dokuya fiziksel zarar vermeyen sökülebilir ışık, sensör ve mekânsal ses yerleştirmeleri.')">
-                    <div class="img-box">
-                        <img src="gorseller/06_Aydos_Kalesi_Acik_Hava_AR_ve_Enstalasyon/mekana_ozgu_dijital_enstalasyon_2.jpg" alt="4 Enstalasyon">
-                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-purple-400 font-bold border border-purple-500/30">4 Enstalasyon</div>
-                    </div>
-                    <div class="content-box">
-                        <h4 class="text-base font-extrabold text-white">4 Dijital Enstalasyon</h4>
-                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">Kalede taş dokuya duyarlı ışık ve ses yerleştirmeleri.</p>
-                    </div>
-                </div>
-
-                <!-- 8. Aydos Dijital Arşivi -->
-                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/ciktilar/dijital_arsiv_arayuzu.jpg', 'Aydos Kalesi Dijital Arşivi', 'Kalenin tarihî, mimari, arkeolojik ve rölöve belgelerinin toplandığı 3B veri tabanı ve yazılım altyapısı.')">
-                    <div class="img-box">
-                        <img src="gorseller/ciktilar/dijital_arsiv_arayuzu.jpg" alt="Dijital Arşiv">
-                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-cyan-400 font-bold border border-cyan-500/30">Yazılım</div>
+                        <img src="gorseller/ciktilar/dijital_arsiv_arayuzu.jpg" alt="Aydos Dijital Arşivi">
+                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-emerald-400 font-bold border border-emerald-500/30">2.000 Dijital Belge</div>
                     </div>
                     <div class="content-box">
                         <h4 class="text-base font-extrabold text-white">Aydos Dijital Arşivi</h4>
-                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">Tarihî belgelerin 3B veri tabanı ve yazılımı.</p>
+                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">2.000 sayısallaştırılmış tarihî, mimari ve arkeolojik belge.</p>
+                    </div>
+                </div>
+
+                <!-- 4. 6 Teknik Uzmanlık Alanı (176 Ders Saati) -->
+                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/ciktilar/oyun_ekrani.jpg', 'Teknik ve Uygulamalı Eğitimler (176 Ders Saati)', 'Oyun Geliştirme (32s), Dijital Uygulama ve AR (32s), Film-Video ve Dijital Hikâye (32s), 3B Model ve Obje (32s), 3B Animasyon ve Karakter (32s) ile Ortak Etkileşimli Yeni Medya (16s) eğitimleri.')">
+                    <div class="img-box">
+                        <img src="gorseller/ciktilar/oyun_ekrani.jpg" alt="Teknik ve Uygulamalı Eğitimler">
+                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-purple-400 font-bold border border-purple-500/30">6 Teknik Alan • 176 Saat</div>
+                    </div>
+                    <div class="content-box">
+                        <h4 class="text-base font-extrabold text-white">Oyun, AR & 3B Eğitimleri</h4>
+                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">5 uzmanlık alanı (32'şer saat) + 16 saat ortak yeni medya eğitimi.</p>
+                    </div>
+                </div>
+
+                <!-- 5. 10 Eğitim / 216 Ders Saati (88 Saat/Katılımcı) -->
+                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/ciktilar/mobil_uygulama.jpg', '10 Eğitim Programı / 216 Ders Saati', 'Ay 3–5 arası 120 gence verilen Sanatsal Temeller (16s), Teknik Eğitim (48s), Portföy (8s), Fikrî Mülkiyet (8s) ve Kariyer/TÜBİTAK 1812 BiGG (8s) modülleriyle katılımcı başı 88 saat eğitim.')">
+                    <div class="img-box">
+                        <img src="gorseller/ciktilar/mobil_uygulama.jpg" alt="216 Ders Saati Eğitim">
+                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-cyan-400 font-bold border border-cyan-500/30">216 Saat • 88s/Kişi</div>
+                    </div>
+                    <div class="content-box">
+                        <h4 class="text-base font-extrabold text-white">10 Eğitim / 216 Ders Saati</h4>
+                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">Katılımcı başı 88 saat; TÜBİTAK 1812 BiGG tanıtımı dâhil.</p>
+                    </div>
+                </div>
+
+                <!-- 6. 3B Model, Animasyon ve Fotogrametri -->
+                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/ciktilar/3d_modeller.jpg', '3B Model, Animasyon ve Fotogrametri Varlıkları', 'Dijital Tasarım Laboratuvarı\'ndaki 13 yüksek performanslı PC, fotogrametri sinema kamerası, drone ve AR gözlüğüyle geliştirilen 3B mimari ve karakter varlıkları.')">
+                    <div class="img-box">
+                        <img src="gorseller/ciktilar/3d_modeller.jpg" alt="3B Model ve Fotogrametri">
+                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-amber-400 font-bold border border-amber-500/30">13 PC • Fotogrametri</div>
+                    </div>
+                    <div class="content-box">
+                        <h4 class="text-base font-extrabold text-white">3B Model & Fotogrametri</h4>
+                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">Sinema kamerası, drone ve 16 GB GPU istasyonlarla 3B üretim.</p>
+                    </div>
+                </div>
+
+                <!-- 7. Kalıcı Sergi Donanımı (50" Kiosk, 3 VR Gözlük, Hologram) -->
+                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/ciktilar/vr_deneyimi.jpg', 'Kalıcı Sergi Donanımı: Hologram, 50&quot; Kiosk & 3 VR Gözlük', 'Aydos Kalesi Kalıcı Sergi Alanı\'nda yer alan hologram vitrin ve fan, 50&quot; dokunmatik kiosk, 3 VR gözlük, 2 ziyaretçi tableti, 2 koleksiyon vitrini ve 8 sergi kaidesi.')">
+                    <div class="img-box">
+                        <img src="gorseller/ciktilar/vr_deneyimi.jpg" alt="3 VR Gözlük ve 50 Kiosk">
+                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-purple-400 font-bold border border-purple-500/30">50&quot; Kiosk • 3 VR</div>
+                    </div>
+                    <div class="content-box">
+                        <h4 class="text-base font-extrabold text-white">Hologram, Kiosk & 3 VR</h4>
+                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">50&quot; dokunmatik kiosk, 3 VR gözlük, 2 tablet ve hologram vitrin.</p>
+                    </div>
+                </div>
+
+                <!-- 8. Tarihî Dokuya Duyarlı Sökülebilir Enstalasyon -->
+                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/06_Aydos_Kalesi_Acik_Hava_AR_ve_Enstalasyon/mekana_ozgu_dijital_enstalasyon_2.jpg', 'Tarihî Dokuya Zarar Vermeyen Enstalasyon Çözümleri', 'Kültürel mirasın korunması gözetilerek tarihî taş dokuya fiziksel müdahale gerektirmeyen, gerektiğinde sökülebilir ve yeniden uygulanabilir ışık ve ses yerleştirmeleri.')">
+                    <div class="img-box">
+                        <img src="gorseller/06_Aydos_Kalesi_Acik_Hava_AR_ve_Enstalasyon/mekana_ozgu_dijital_enstalasyon_2.jpg" alt="Sökülebilir Enstalasyon">
+                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-cyan-400 font-bold border border-cyan-500/30">Sökülebilir Sistem</div>
+                    </div>
+                    <div class="content-box">
+                        <h4 class="text-base font-extrabold text-white">Mekâna Özgü Enstalasyon</h4>
+                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">Tarihî dokuya müdahalesiz, sökülebilir ışık ve ses kurguları.</p>
                     </div>
                 </div>
             </div>
         </div>
 
-        <!-- SCREEN 4: GENÇ TASARIMLAR & LİSANS (SADE ÜRÜN GÖRSELLERİ İLE DETAYLANDIRILMIŞ) -->
+        <!-- SCREEN 4: GENÇ TASARIMLAR, 80 ÜRÜN/PROTOTİP & 25 LİSANSLI ESER -->
         <div id="screen-tasarimlar" class="h-full flex flex-col gap-4 overflow-hidden hidden">
             <div class="flex items-center justify-between shrink-0">
                 <div>
-                    <h2 class="text-xl font-extrabold text-white tracking-tight">Genç Tasarımlar, Prototipler & Lisanslar</h2>
-                    <p class="text-xs text-slate-400 font-light">300 Tasarım • 160 Prototip • 60 Lisanslı Ürün • 160 Portfolyo</p>
+                    <h2 class="text-xl font-extrabold text-white tracking-tight">Genç Tasarımlar, 80 Ürün/Prototip & 25 Lisanslı Eser</h2>
+                    <p class="text-xs text-slate-400 font-light">120 Genç (16–29 Yaş) • 80 Ürün/Prototip (3 Aşamalı Jüri Kritiği) • 25 Lisanslanabilir Ürün • 8 İstihdam</p>
                 </div>
-                <span class="text-xs font-bold text-amber-400 bg-amber-500/10 border border-amber-500/30 px-3 py-1 rounded-lg">Fikrî Mülkiyet</span>
+                <span class="text-xs font-bold text-amber-400 bg-amber-500/10 border border-amber-500/30 px-3 py-1 rounded-lg">Özyeğin & Gedik Üniversitesi Desteği</span>
             </div>
 
             <div class="flex-1 grid grid-cols-4 gap-4 overflow-hidden">
-                <!-- 1. 300 Tasarım -->
-                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/ciktilar/tasarim_eskizleri.jpg', '300 Tasarlanan Eser ve Fikir', '160 gencin mentörlük ve sanatsal kritik desteğiyle geliştirdiği konsept çizimler, dijital illüstrasyonlar ve tasarım eskizleri.')">
+                <!-- 1. 120 Genç & 216 Ders Saati -->
+                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/ciktilar/tasarim_eskizleri.jpg', '120 Genç Katılımcı & 216 Ders Saati Eğitim', '16–29 yaş grubundaki (Sultanbeyli öncelikli; Sancaktepe ve Çekmeköy\'den) 120 genç, 10 eğitim modülünde kişi başı 88 ders saati eğitim alarak katılım sertifikası ve portföy geliştirir.')">
                     <div class="img-box bg-dark-900 flex items-center justify-center">
-                        <img src="gorseller/ciktilar/tasarim_eskizleri.jpg" alt="300 Tasarım">
-                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-cyan-400 font-bold border border-cyan-500/30">300 Tasarım</div>
+                        <img src="gorseller/ciktilar/tasarim_eskizleri.jpg" alt="120 Genç Eğitim">
+                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-cyan-400 font-bold border border-cyan-500/30">120 Genç • 216 Saat</div>
                     </div>
                     <div class="content-box">
-                        <h4 class="text-base font-extrabold text-white">300 Özgün Tasarım</h4>
-                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">Konsept eskizler, illüstrasyonlar ve dijital tasarım dosyaları.</p>
+                        <h4 class="text-base font-extrabold text-white">120 Genç Katılımcı</h4>
+                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">10 eğitim modülü (katılımcı başı 88 saat) ve 120 sertifika.</p>
                     </div>
                 </div>
 
-                <!-- 2. 160 Prototip -->
-                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/ciktilar/prototip_numuneler_beyaz_fon.jpg', '160 Üretilen Prototip ve Numune', '3D yazıcı, CNC ve zanaat araçlarıyla somutlaştırılmış, test edilebilir fiziksel ve dijital ürün numuneleri.')">
+                <!-- 2. 80 Genç → 80 Ürün/Prototip -->
+                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/ciktilar/prototip_numuneler_beyaz_fon.jpg', '80 Genç → 80 Özgün Ürün ve Prototip', 'Ay 5–16 arasında seçilen 80 genç; belediye, üniversite ve sektör temsilcisinden oluşan 3 kişilik jürinin fikir, prototip ve nihai ürün aşamalarındaki 3 kritiğiyle 80 özgün ürün üretir.')">
                     <div class="img-box bg-white flex items-center justify-center p-3">
-                        <img src="gorseller/ciktilar/prototip_numuneler_beyaz_fon.jpg" alt="160 Prototip" class="!object-contain">
-                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-amber-400 font-bold border border-amber-500/30">160 Numune</div>
+                        <img src="gorseller/ciktilar/prototip_numuneler_beyaz_fon.jpg" alt="80 Ürün ve Prototip" class="!object-contain">
+                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-amber-400 font-bold border border-amber-500/30">80 Ürün/Prototip</div>
                     </div>
                     <div class="content-box">
-                        <h4 class="text-base font-extrabold text-white">160 Üretilen Prototip</h4>
-                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">Beyaz fonda 3B baskı mimari parçalar ve test numuneleri.</p>
+                        <h4 class="text-base font-extrabold text-white">80 Özgün Ürün/Prototip</h4>
+                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">3 aşamalı jüri kritiğiyle 80 genç tarafından geliştirilen ürünler.</p>
                     </div>
                 </div>
 
-                <!-- 3. 60 Lisanslı Ürün -->
-                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/ciktilar/lisansli_urun_seti_beyaz_fon.jpg', '60 Lisanslanan Ürün', 'Telif hakkı, marka veya tasarım tescili alınarak ticari kullanıma ve telifli dolaşıma hazır ürün portföyü.')">
+                <!-- 3. 25 Lisanslanabilir Ürün/Eser -->
+                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/ciktilar/lisansli_urun_seti_beyaz_fon.jpg', '25 Lisanslanabilir Ürün ve Eser', 'Özyeğin Üniversitesi\'nin fikrî mülkiyet, telif hakları, lisanslama ve ticarileştirme danışmanlığıyla profesyonel kullanıma ve ekonomik değere dönüşmeye hazırlanan 25 seçili ürün.')">
                     <div class="img-box bg-white flex items-center justify-center p-3">
-                        <img src="gorseller/ciktilar/lisansli_urun_seti_beyaz_fon.jpg" alt="60 Lisanslı Ürün" class="!object-contain">
-                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-emerald-400 font-bold border border-emerald-500/30">60 Tescilli</div>
+                        <img src="gorseller/ciktilar/lisansli_urun_seti_beyaz_fon.jpg" alt="25 Lisanslı Ürün" class="!object-contain">
+                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-emerald-400 font-bold border border-emerald-500/30">25 Lisanslı Eser</div>
                     </div>
                     <div class="content-box">
-                        <h4 class="text-base font-extrabold text-white">60 Lisanslı Ürün</h4>
-                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">Telif ve tasarım tescili alınmış ticari ürün portföyü.</p>
+                        <h4 class="text-base font-extrabold text-white">25 Lisanslı Eser</h4>
+                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">Fikrî mülkiyet ve lisanslama sürecine hazırlanan 25 ürün.</p>
                     </div>
                 </div>
 
-                <!-- 4. 160 Portfolyo -->
-                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/ciktilar/dijital_katalog.jpg', '160 Tasarımcı Portfolyosu', 'Gençlerin sektörel istihdam ve freelance başvurularda kullanacağı profesyonel dijital portfolyo ve showreel dosyaları.')">
+                <!-- 4. 8 İstihdam & TÜBİTAK 1812 BiGG -->
+                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/ciktilar/dijital_katalog.jpg', '8 İstihdam (2 Sürekli + 6 Proje Bazlı) & BiGG', 'Sultanbeyli Belediyesi Kariyer Merkezi ve SUGİAD iş birliğiyle 2 gencin 1 yıldan uzun sürekli, 6 gencin 1 yıldan kısa proje bazlı istihdamı; Gedik Üniversitesi ile TÜBİTAK 1812 BiGG yönlendirmesi.')">
                     <div class="img-box">
-                        <img src="gorseller/ciktilar/dijital_katalog.jpg" alt="160 Portfolyo">
-                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-purple-400 font-bold border border-purple-500/30">160 Portfolyo</div>
+                        <img src="gorseller/ciktilar/dijital_katalog.jpg" alt="8 İstihdam ve Portföy">
+                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-purple-400 font-bold border border-purple-500/30">8 İstihdam • BiGG</div>
                     </div>
                     <div class="content-box">
-                        <h4 class="text-base font-extrabold text-white">160 Portfolyo & Sunum</h4>
-                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">Gençlerin sektörel istihdam ve showreel dosyaları.</p>
+                        <h4 class="text-base font-extrabold text-white">8 İstihdam & Portföy</h4>
+                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">2 sürekli (&gt;1 yıl) + 6 proje bazlı (&lt;1 yıl) istihdam & BiGG.</p>
                     </div>
                 </div>
             </div>
         </div>
 
-        <!-- SCREEN 5: AYDOS SANAT TOPLULUĞU VE FAALİYETLERİ (AÇIKLAMALI GÖRSEL KARTLAR) -->
+        <!-- SCREEN 5: AYDOS SANAT PLATFORMU, ORTAKLAR VE YAYGINLAŞTIRMA -->
         <div id="screen-topluluk" class="h-full flex flex-col gap-4 overflow-hidden hidden">
             <div class="flex items-center justify-between shrink-0">
                 <div>
-                    <h2 class="text-xl font-extrabold text-white tracking-tight">Aydos Sanat Topluluğu ve Faaliyetleri</h2>
-                    <p class="text-xs text-slate-400 font-light">Yerel Sanatçılar • Tasarımcılar • Yaratıcı Atölyeler • Sanat Günleri • Festival Ağı</p>
+                    <h2 class="text-xl font-extrabold text-white tracking-tight">Aydos Sanat Platformu, Paydaşlar ve Etkinlikler</h2>
+                    <p class="text-xs text-slate-400 font-light">3 Ortak • 4 İştirakçi (10 İş Birliği) • 25 İyi Uygulama Ziyareti • 6 Sanat Günleri • 3 Tema Atölye (500 Kişi) • 2.000 Kişilik Festival</p>
                 </div>
-                <span class="text-xs font-bold text-emerald-400 bg-emerald-500/10 border border-emerald-500/30 px-3 py-1 rounded-lg">Kalıcı Sanat Ekosistemi</span>
+                <span class="text-xs font-bold text-emerald-400 bg-emerald-500/10 border border-emerald-500/30 px-3 py-1 rounded-lg">14 Yaygınlaştırma Faaliyeti</span>
             </div>
 
             <div class="flex-1 grid grid-cols-4 gap-4 overflow-hidden">
-                <!-- 1. Sanat Topluluğu Ağı -->
-                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/ciktilar/sanat_toplulugu_agi.jpg', 'Aydos Sanat Topluluğu Ağı', 'Sultanbeyli\'deki yerel sanatçıları, genç tasarımcıları, zanaatkârları ve akademisyenleri ortak üretim zemininde buluşturan kalıcı organizasyonel ağ ve üye veri tabanı.')">
+                <!-- 1. Aydos Sanat Platformu & 10 Kurumsal İş Birliği -->
+                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/ciktilar/sanat_toplulugu_agi.jpg', 'Aydos Sanat Platformu & 10 Kurumsal İş Birliği', '3 Ortak: İstanbul İl Kültür ve Turizm Müdürlüğü, Gedik Üniversitesi, Özyeğin Üniversitesi. 4 İştirakçi: Sultanbeyli İlçe Millî Eğitim Müdürlüğü, SUGİAD, UDGD, Yunt Sanat Galerisi ve iş gölgeleme kapsamında 3 firma ile toplam 10 iş birliği.')">
                     <div class="img-box">
-                        <img src="gorseller/ciktilar/sanat_toplulugu_agi.jpg" alt="Sanat Topluluğu Ağı">
-                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-cyan-400 font-bold border border-cyan-500/30">Topluluk Ağı</div>
+                        <img src="gorseller/ciktilar/sanat_toplulugu_agi.jpg" alt="Aydos Sanat Platformu">
+                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-cyan-400 font-bold border border-cyan-500/30">3 Ortak • 4 İştirakçi</div>
                     </div>
                     <div class="content-box">
-                        <h4 class="text-base font-extrabold text-white">Sanat Topluluğu Ağı</h4>
-                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">Yerel sanatçı ve gençleri buluşturan sürdürülebilir organizasyon ağı.</p>
+                        <h4 class="text-base font-extrabold text-white">Aydos Sanat Platformu</h4>
+                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">İl Kültür, Gedik & Özyeğin Üni., MEM, SUGİAD, UDGD, Yunt (10 iş birliği).</p>
                     </div>
                 </div>
 
-                <!-- 2. Yaratıcı Sanat Atölyeleri -->
-                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/02_Prototipleme_ve_Uretim_Atolyesi/prototip_lazer_3d_ve_zanaat_1.jpg', 'Yaratıcı Sanat Atölyeleri', 'Hafta sonları 3 farklı temada (geleneksel motifler, dijital zanaat, seramik ve ahşap) 15\'er kişilik gruplarla düzenlenen 20 uygulamalı atölye çalışması.')">
+                <!-- 2. 3 Temada Yaratıcı Sanat Atölyesi (500 Katılımcı) -->
+                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/02_Prototipleme_ve_Uretim_Atolyesi/prototip_lazer_3d_ve_zanaat_1.jpg', '3 Temada Yaratıcı Sanat Atölyesi (500 Katılımcı)', 'Projenin 6. ve 16. ayları arasında Yunt Sanat Galerisi desteğiyle 3 farklı temada düzenlenen Yaratıcı Sanat Atölyeleri ile toplam 500 katılımcıya ulaşılır.')">
                     <div class="img-box">
-                        <img src="gorseller/02_Prototipleme_ve_Uretim_Atolyesi/prototip_lazer_3d_ve_zanaat_1.jpg" alt="Sanat Atölyeleri">
-                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-amber-400 font-bold border border-amber-500/30">20 Atölye • 300 Kişi</div>
+                        <img src="gorseller/02_Prototipleme_ve_Uretim_Atolyesi/prototip_lazer_3d_ve_zanaat_1.jpg" alt="Yaratıcı Sanat Atölyeleri">
+                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-amber-400 font-bold border border-amber-500/30">3 Tema • 500 Katılımcı</div>
                     </div>
                     <div class="content-box">
                         <h4 class="text-base font-extrabold text-white">Yaratıcı Sanat Atölyeleri</h4>
-                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">3 farklı temada 20 uygulamalı zanaat ve tasarım atölyesi.</p>
+                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">Ay 6–16 arasında 3 temada toplam 500 katılımcılı atölyeler.</p>
                     </div>
                 </div>
 
-                <!-- 3. Aydos Sanat Günleri Söyleşileri -->
-                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/08_Aydos_Sanat_Gunleri_Soylesi_Salonu/sanat_gunleri_ogrenci_soylesisi_1.jpg', 'Aydos Sanat Günleri Söyleşileri', 'İki ayda bir usta sanatçılar ve küratörlerle düzenlenen 6 söyleşi günü (18 oturum). Sabah öğrenci masterclass oturumu, öğleden sonra halka açık sanat paneli.')">
+                <!-- 3. 6 Aydos Sanat Günleri & 25 İyi Uygulama Ziyareti -->
+                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/08_Aydos_Sanat_Gunleri_Soylesi_Salonu/sanat_gunleri_ogrenci_soylesisi_1.jpg', '6 Aydos Sanat Günleri & 25 İyi Uygulama Ziyareti', 'Ay 3–13 arasında iki ayda bir düzenlenen 6 Aydos Sanat Günleri buluşmasında (gençlere + halka açık 2\'şer oturum) söyleşiler; ayrıca Dream Games, X Media Art Museum (XMAM), Miniatürk, İBB Dijital Deneyim Merkezi ve Galata Kulesi başta 25 iyi uygulama ziyareti.')">
                     <div class="img-box">
-                        <img src="gorseller/08_Aydos_Sanat_Gunleri_Soylesi_Salonu/sanat_gunleri_ogrenci_soylesisi_1.jpg" alt="Sanat Günleri Söyleşi">
-                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-purple-400 font-bold border border-purple-500/30">18 Söyleşi Oturumu</div>
+                        <img src="gorseller/08_Aydos_Sanat_Gunleri_Soylesi_Salonu/sanat_gunleri_ogrenci_soylesisi_1.jpg" alt="Aydos Sanat Günleri ve Ziyaretler">
+                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-purple-400 font-bold border border-purple-500/30">6 Buluşma • 25 Ziyaret</div>
                     </div>
                     <div class="content-box">
-                        <h4 class="text-base font-extrabold text-white">Sanat Günleri Söyleşileri</h4>
-                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">12 usta sanatçı ile 18 oturumda masterclass ve açık paneller.</p>
+                        <h4 class="text-base font-extrabold text-white">Sanat Günleri & Ziyaretler</h4>
+                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">6 buluşma × 2 oturum ve Dream Games, XMAM, Miniatürk, İBB, Galata dahil 25 ziyaret.</p>
                     </div>
                 </div>
 
-                <!-- 4. Sanat ve Tasarım Festivali -->
-                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/07_Aydos_Sanat_ve_Tasarim_Festivali/festival_ve_tasarim_yarismasi_ana_alan_1.jpg', 'Aydos Sanat ve Tasarım Festivali', '2.000 kişinin katıldığı, Aydos Tasarım Yarışması ödül töreni, dev LED açık hava sergisi, çocuk arkeoloji kazı atölyesi ve hazine avı etkinlikleri.')">
+                <!-- 4. 2 Günlük 2.000 Kişilik Festival & 14 Yaygınlaştırma -->
+                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/07_Aydos_Sanat_ve_Tasarim_Festivali/festival_ve_tasarim_yarismasi_ana_alan_1.jpg', '2 Günlük 2.000 Kişilik Festival & 14 Yaygınlaştırma Faaliyeti', 'Son 2 ayda 2.000 kişinin katılımıyla 2 günlük Festival (UDGD jürisiyle Yarışma + 3 ödül, Sergi, Söyleşi, Atölye), 1 açılış + 1 kapanış toplantısı, 1 kalıcı + 1 geçici sergi dâhil 14 yaygınlaştırma faaliyeti.')">
                     <div class="img-box">
-                        <img src="gorseller/07_Aydos_Sanat_ve_Tasarim_Festivali/festival_ve_tasarim_yarismasi_ana_alan_1.jpg" alt="Sanat Festivali">
-                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-emerald-400 font-bold border border-emerald-500/30">2 Gün • 2.000 Katılım</div>
+                        <img src="gorseller/07_Aydos_Sanat_ve_Tasarim_Festivali/festival_ve_tasarim_yarismasi_ana_alan_1.jpg" alt="Sanat ve Tasarım Festivali">
+                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-emerald-400 font-bold border border-emerald-500/30">2 Gün • 2.000 Kişi</div>
                     </div>
                     <div class="content-box">
                         <h4 class="text-base font-extrabold text-white">Sanat & Tasarım Festivali</h4>
-                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">Tasarım yarışması ödül töreni, açık hava sergileri ve atölyeler.</p>
+                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">Yarışma (3 ödül), Sergi, Söyleşi, Atölye; 1 açılış + 1 kapanış toplantısı.</p>
                     </div>
                 </div>
             </div>
         </div>
 
-        <!-- SCREEN 6: AYDOS KOLEKSİYONU & YAYIN -->
+        <!-- SCREEN 6: AYDOS KOLEKSİYONU & GÖRÜNÜRLÜK -->
         <div id="screen-koleksiyon" class="h-full flex flex-col gap-4 overflow-hidden hidden">
             <div class="flex items-center justify-between shrink-0">
                 <div>
-                    <h2 class="text-xl font-extrabold text-white tracking-tight">Aydos Koleksiyonu ve Fiziksel Ürünler</h2>
-                    <p class="text-xs text-slate-400 font-light">20 Özgün Desen • 16 Ürün Grubu • Kamusal Donatılar • E-Katalog</p>
+                    <h2 class="text-xl font-extrabold text-white tracking-tight">Aydos Tasarım Koleksiyonu ve Görünürlük Materyalleri</h2>
+                    <p class="text-xs text-slate-400 font-light">20 Özgün Desen • 16 Ürün Türü (Faaliyet 4.3) • 500 Bez Çanta (Ay 16–17) • 500 Proje Kataloğu</p>
                 </div>
                 <div class="flex gap-2 text-xs font-mono">
-                    <span class="text-amber-400 bg-amber-500/10 border border-amber-500/30 px-3 py-1 rounded-lg">20 Desen</span>
-                    <span class="text-cyan-400 bg-cyan-500/10 border border-cyan-500/30 px-3 py-1 rounded-lg">Kamusal Donatılar</span>
+                    <span class="text-amber-400 bg-amber-500/10 border border-amber-500/30 px-3 py-1 rounded-lg">20 Özgün Desen</span>
+                    <span class="text-cyan-400 bg-cyan-500/10 border border-cyan-500/30 px-3 py-1 rounded-lg">16 Ürün Türü</span>
                 </div>
             </div>
 
             <div class="flex-1 grid grid-cols-4 gap-4 overflow-hidden">
-                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/ciktilar/ahsap_panel_beyaz_fon.jpg', 'Geometrik Ahşap Paneller', 'Selçuklu taş oyma motiflerinden üretilen lazer kesim modüler ahşap kafes paneller.')">
+                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/ciktilar/ahsap_panel_beyaz_fon.jpg', '20 Özgün Desen & Grafik Tasarım (Faaliyet 4.3)', 'Aydos Kalesi\'nin tarihî, mimari, arkeolojik, kültürel ve doğal unsurlarından beslenerek ortak görsel kimlik oluşturmak üzere hazırlanan 20 farklı desen ve grafik tasarım.')">
                     <div class="img-box bg-white flex items-center justify-center p-3">
-                        <img src="gorseller/ciktilar/ahsap_panel_beyaz_fon.jpg" alt="Ahşap Paneller" class="!object-contain">
-                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-cyan-400 font-bold border border-cyan-500/30">Desen 01-05</div>
+                        <img src="gorseller/ciktilar/ahsap_panel_beyaz_fon.jpg" alt="20 Özgün Desen" class="!object-contain">
+                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-cyan-400 font-bold border border-cyan-500/30">20 Özgün Desen</div>
                     </div>
                     <div class="content-box">
-                        <h4 class="text-base font-extrabold text-white">Ahşap Paneller</h4>
-                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">Selçuklu taş oyma motiflerinden üretilen modüler ahşap paneller.</p>
+                        <h4 class="text-base font-extrabold text-white">20 Özgün Desen</h4>
+                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">Aydos Kalesi'nin tarihî ve mimari izlerinden 20 grafik tasarım.</p>
                     </div>
                 </div>
 
-                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/ciktilar/maket_beyaz_fon.jpg', '3D Kalıntı Maket Serisi', 'Kalenin sur ve kulelerinin 3B yazıcı ile üretilmiş ölçekli replikaları.')">
+                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/ciktilar/lisansli_urun_seti_beyaz_fon.jpg', '16 Ürün Türünde Koleksiyon (Faaliyet 4.3)', 'Dolma kalem, broş, rozet, anahtarlık, magnet, kupa, fincan takımı, runner ve kırlent kılıfı takımı, fular, cüzdan, şal, bez çanta, ajanda, defter, minder ve organizer çanta tasarımları.')">
                     <div class="img-box bg-white flex items-center justify-center p-3">
-                        <img src="gorseller/ciktilar/maket_beyaz_fon.jpg" alt="3D Maket" class="!object-contain">
-                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-amber-400 font-bold border border-amber-500/30">Desen 06-10</div>
+                        <img src="gorseller/ciktilar/lisansli_urun_seti_beyaz_fon.jpg" alt="16 Ürün Türü" class="!object-contain">
+                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-amber-400 font-bold border border-amber-500/30">16 Ürün Türü</div>
                     </div>
                     <div class="content-box">
-                        <h4 class="text-base font-extrabold text-white">3D Kalıntı Maketleri</h4>
-                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">Kalenin sur ve kulelerinin 3B yazıcı ile üretilmiş replikaları.</p>
+                        <h4 class="text-base font-extrabold text-white">16 Ürün Türü</h4>
+                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">Dolma kalem, broş, rozet, kupa, fincan, fular, şal, ajanda ve organizer.</p>
                     </div>
                 </div>
 
-                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/ciktilar/kamusal_donatilar.jpg', 'Kamusal Sanat Donatıları', 'Superpool mekânsal danışmanlığı ile Aydos Kalesi ve kültür rotası boyunca konumlandırılacak kamusal sanatsal yerleştirmeler ve açık hava oturma/deneyim donatıları.')">
-                    <div class="img-box">
-                        <img src="gorseller/ciktilar/kamusal_donatilar.jpg" alt="Kamusal Donatılar">
-                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-emerald-400 font-bold border border-emerald-500/30">Superpool Danışmanlığı</div>
+                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/ciktilar/bez_canta_beyaz_fon.jpg', '500 Bez Çanta Üretimi (Ay 16–17 • Faaliyet 6.5)', 'Gençler tarafından geliştirilen özgün tasarımlardan seçilen çalışmaların uygulanacağı 500 adet bez çanta; Ay 16–17 döneminde üretilerek sergiler, Sanat Günleri ve festivalde dağıtılır.')">
+                    <div class="img-box bg-white flex items-center justify-center p-3">
+                        <img src="gorseller/ciktilar/bez_canta_beyaz_fon.jpg" alt="500 Bez Çanta" class="!object-contain">
+                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-emerald-400 font-bold border border-emerald-500/30">500 Bez Çanta</div>
                     </div>
                     <div class="content-box">
-                        <h4 class="text-base font-extrabold text-white">Kamusal Sanat Donatıları</h4>
-                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">Aydos rotası sanatsal yerleştirme ve açık hava deneyim donatıları.</p>
+                        <h4 class="text-base font-extrabold text-white">500 Bez Çanta</h4>
+                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">Ay 16–17'de gençlerin tasarımlarıyla üretilen 500 adet bez çanta.</p>
                     </div>
                 </div>
 
-                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/ciktilar/lisansli_urun_seti_beyaz_fon.jpg', '16 Ticari Ürün Grubu & E-Katalog', 'Tescil belgeli porselen kupa, broş, deri ajanda, fular ve seramik koleksiyonu ile dijital proje kataloğu.')">
+                <div class="showcase-card" onclick="openOutputSplitModal('gorseller/ciktilar/maket_beyaz_fon.jpg', '500 Proje Kataloğu & Görünürlük Materyalleri', '500 basılı proje kataloğu, 1 proje web sitesi, ışıklı merkez tabelası, 4 yönlendirme tabelası, 2 İSTKA destek levhası, 5 kırlangıç bayrak ve 4 roll-up.')">
                     <div class="img-box bg-white flex items-center justify-center p-3">
-                        <img src="gorseller/ciktilar/lisansli_urun_seti_beyaz_fon.jpg" alt="Lisanslı Ürün Seti" class="!object-contain">
-                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-cyan-400 font-bold border border-cyan-500/30">16 Ürün Grubu</div>
+                        <img src="gorseller/ciktilar/maket_beyaz_fon.jpg" alt="500 Proje Kataloğu ve Görünürlük" class="!object-contain">
+                        <div class="absolute top-3 left-3 bg-dark-950/80 backdrop-blur px-2.5 py-1 rounded-md text-[10px] font-mono text-cyan-400 font-bold border border-cyan-500/30">500 Proje Kataloğu</div>
                     </div>
                     <div class="content-box">
-                        <h4 class="text-base font-extrabold text-white">16 Ticari Ürün Grubu</h4>
-                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">Kupa, rozet, ajanda, fular ve seramik koleksiyonu.</p>
+                        <h4 class="text-base font-extrabold text-white">500 Katalog & Görünürlük</h4>
+                        <p class="text-xs text-slate-300 font-light mt-1 line-clamp-2">500 proje kataloğu, 2 İSTKA levhası, 4 roll-up, 5 kırlangıç bayrak.</p>
                     </div>
                 </div>
             </div>
@@ -904,7 +915,7 @@
             </button>
 
             <button onclick="switchKioskScreen('sanat')" id="kiosk-nav-sanat" class="px-4 py-2.5 rounded-xl text-xs font-bold flex items-center gap-2 transition active:scale-95 bg-white/5 text-slate-300 hover:bg-white/10">
-                <span>24 DİJİTAL ESER</span>
+                <span>DİJİTAL ÜRETİMLER</span>
             </button>
 
             <button onclick="switchKioskScreen('tasarimlar')" id="kiosk-nav-tasarimlar" class="px-4 py-2.5 rounded-xl text-xs font-bold flex items-center gap-2 transition active:scale-95 bg-white/5 text-slate-300 hover:bg-white/10">
@@ -923,9 +934,9 @@
         <div class="text-right">
             <div class="text-[11px] font-bold text-slate-300 uppercase tracking-wider flex items-center gap-2 justify-end">
                 <span class="w-2 h-2 rounded-full bg-cyan-400"></span>
-                Koyu Oda Terminali
+                Aydos Kreatif Lab Terminali
             </div>
-            <div class="text-[10px] font-mono text-slate-500">Sultanbeyli Belediyesi & İSTKA 2026</div>
+            <div class="text-[10px] font-mono text-slate-500">Sultanbeyli Belediyesi & İSTKA 2026 • 18 ay</div>
         </div>
     </footer>
 
@@ -971,8 +982,8 @@
                 </div>
 
                 <div class="pt-4 border-t border-white/10 flex flex-col gap-1 text-[11px] text-slate-400 font-mono">
-                    <span class="text-slate-500">Sultanbeyli Belediyesi & İSTKA</span>
-                    <span class="text-emerald-400 font-bold">Doğrulanmış Çıktı ✓</span>
+                    <span class="text-slate-500">Sultanbeyli Belediyesi & İSTKA 2026</span>
+                    <span class="text-emerald-400 font-bold">Başvuru Formu Uyumlu ✓</span>
                 </div>
             </div>
         </div>
@@ -980,40 +991,40 @@
 
     <!-- JAVASCRIPT -->
     <script>
-                                const darkKioskSpaces = [
+        const darkKioskSpaces = [
             {
                 id: "01",
                 nameL1: "Aydos Kalesi",
-                nameL2: "Sergi Salonu",
-                loc: "Aydos Kalesi Giriş Alanı",
-                capacity: "100+ Ziyaretçi • Black Box",
+                nameL2: "Kalıcı Sergi Alanı",
+                loc: "Aydos Kalesi Tanıtım ve Sergi Salonu",
+                capacity: "1 Kalıcı Sergi • 2.000 Dijital Belge",
                 img1: {
                     src: "gorseller/05_Aydos_Kalesi_Kapali_Sergi_Salonu/kalici_dijital_sergi_mapping_1.jpg",
-                    caption: "Dijital Sergi: 'Zorlu Bekleyiş' Projeksiyon Mapping ve 3D Hologram Vitrini"
+                    caption: "Kalıcı Sergi Alanı: 2×7 Dakikalık Dijital Hikâye Enstalasyonu, Hologram Vitrin & Fan ve LED Ray Aydınlatma"
                 },
                 img2: {
                     src: "gorseller/05_Aydos_Kalesi_Kapali_Sergi_Salonu/etkilesimli_oyun_kiosklari_ve_vr_2.jpg",
-                    caption: "Etkileşimli Kiosk Alanı: Dokunmatik Oyun Kioskları ve VR İstasyonları"
+                    caption: "Etkileşimli Sergi Donanımı: 50\" Dokunmatik Kiosk, 3 VR Gözlük, 2 Ziyaretçi Tableti ve 8 Sergi Kaidesi"
                 },
                 outputs: [
                     {
-                        title: "3D Hologram Vitrin",
-                        desc: "Aydos kazılarında çıkarılan antik sikke, amfora ve takıların havada süzülen 3B holografik canlandırması.",
+                        title: "Hologram Vitrin & Fan",
+                        desc: "Medya oynatıcı bilgisayar ve hoparlörlerle desteklenen hologram vitrin, hologram fan ve 2 koleksiyon vitrini.",
                         img: "gorseller/ciktilar/hologram_vitrini_yakin.jpg"
                     },
                     {
-                        title: "8 Tema Mapping Şovu",
-                        desc: "Karartılmış salonda duvara yansıtılan sinematik kuşatma ve fetih anlatısı.",
+                        title: "2×7 Dk Dijital Hikâye",
+                        desc: "Faaliyet 4.1 kapsamında Aydos Kalesi tarihinden ilhamla geliştirilen her biri 7 dakikalık 2 dijital hikâye ve enstalasyon.",
                         img: "gorseller/05_Aydos_Kalesi_Kapali_Sergi_Salonu/kalici_dijital_sergi_mapping_1.jpg"
                     },
                     {
-                        title: "2 Dokunmatik Oyun Kiosku",
-                        desc: "Ziyaretçilerin Aydos dijital oyunlarını dokunmatik olarak oynadığı kiosk konsolları.",
+                        title: "50\" Dokunmatik Kiosk",
+                        desc: "Kiosk yazılımı, dijital arşiv altyapısı ve 2 ziyaretçi tabletiyle kalenin tarihî mirasını sunan etkileşimli sistem.",
                         img: "gorseller/ciktilar/oyun_kiosklari_yakin.jpg"
                     },
                     {
-                        title: "5 VR İstasyonu",
-                        desc: "Ziyaretçilerin sanal ortamda kaleyi 360 derece keşfettiği VR gözlük deneyimi.",
+                        title: "3 VR Gözlük & 8 Kaide",
+                        desc: "Salon karartması, ziyaretçi bariyerleri, 3 VR gözlük, 8 sergi kaidesi ve 2.000 sayısallaştırılmış arşiv belgesi.",
                         img: "gorseller/ciktilar/vr_deneyimi.jpg"
                     }
                 ]
@@ -1023,82 +1034,82 @@
                 nameL1: "Açık Hava",
                 nameL2: "AR Parkuru",
                 loc: "Aydos Kalesi Tarihî Sit Alanı",
-                capacity: "Sit Alanı Rotası • IP65",
+                capacity: "1 AR Uygulaması • 5 Tarihî Yapı",
                 img1: {
                     src: "gorseller/06_Aydos_Kalesi_Acik_Hava_AR_ve_Enstalasyon/artirilmis_gerceklik_ar_parkuru_1.jpg",
-                    caption: "Açık Hava AR Parkuru: Tablet ile Kilise Kalıntısının 3B Rekonstrüksiyonu"
+                    caption: "Faaliyet 4.2 AR Uygulaması: Kilise, Tahıl Ambarı, Yaşam Alanları, Kale Surları ve Su Sarnıçları 3B Rekonstrüksiyonu"
                 },
                 img2: {
                     src: "gorseller/06_Aydos_Kalesi_Acik_Hava_AR_ve_Enstalasyon/mekana_ozgu_dijital_enstalasyon_2.jpg",
-                    caption: "Mekâna Özgü Enstalasyon: Tarihî Taş Surlarda Akşam Işık ve Ses Sanatı"
+                    caption: "Tarihî Dokuya Duyarlı Enstalasyon: Sökülebilir ve Yeniden Uygulanabilir Işık, Ses ve Etkileşim Çözümleri"
                 },
                 outputs: [
                     {
-                        title: "5 AR Rekonstrüksiyon",
-                        desc: "Kilise, sarnıç, tahıl ambarı ve sur kalıntıları üzerinde çalışan 3B rekonstrüksiyon uygulamaları.",
+                        title: "1 AR Uygulaması (5 Yapı)",
+                        desc: "Faaliyet 4.2: Kilise, Tahıl Ambarı, Yaşam Alanları, Kale Surları ve Su Sarnıçlarını mobil cihazlarla 3B canlandıran AR uygulaması.",
                         img: "gorseller/ciktilar/ar_kilise_rekonstruksiyon.jpg"
                     },
                     {
-                        title: "4 Açık Hava Enstalasyonu",
-                        desc: "Taş dokuya fiziksel zarar vermeyen sökülebilir ışık, sensör ve mekânsal ses yerleştirmeleri.",
+                        title: "Sökülebilir Enstalasyon",
+                        desc: "Kültürel mirasın korunması gözetilerek taş dokuya fiziksel müdahale gerektirmeyen ışık ve ses yerleştirmeleri.",
                         img: "gorseller/06_Aydos_Kalesi_Acik_Hava_AR_ve_Enstalasyon/mekana_ozgu_dijital_enstalasyon_2.jpg"
                     },
                     {
-                        title: "Kamusal Sanat Donatıları",
-                        desc: "Superpool mekânsal danışmanlığı ile rota boyunca konumlandırılan açık hava oturma ve sanat donatıları.",
-                        img: "gorseller/ciktilar/kamusal_donatilar.jpg"
+                        title: "Aydos Dijital Arşivi",
+                        desc: "İstanbul İl Kültür ve Turizm Müdürlüğü danışmanlığıyla sayısallaştırılan 2.000 belgeye dayalı ortak referans veri tabanı.",
+                        img: "gorseller/ciktilar/dijital_arsiv_arayuzu.jpg"
                     },
                     {
-                        title: "AR Yönlendirme Levhaları",
-                        desc: "Ziyaretçilerin kameralarını doğrultarak AR modelini tetiklediği özel yönlendirme plakaları.",
+                        title: "Yönlendirme Levhaları",
+                        desc: "4 yönlendirme tabelası, 2 İSTKA destek levhası ve ziyaretçi etkileşimini tetikleyen açık alan bilgi noktaları.",
                         img: "gorseller/ciktilar/ar_yonlendirme_levhasi.jpg"
                     }
                 ]
             },
             {
                 id: "03",
-                nameL1: "Yapay Zekâ",
-                nameL2: "Sanat Atölyesi",
-                loc: "Recep Tayyip Erdoğan Kültür Kompleksi",
-                capacity: "25 Workstation • 70 m²",
+                nameL1: "Dijital Tasarım",
+                nameL2: "Laboratuvarı",
+                loc: "Recep Tayyip Erdoğan Kültür-Sanat ve Spor Kompleksi",
+                capacity: "13 Yüksek Performanslı PC • 86\" Ekran",
                 img1: {
                     src: "gorseller/01_Bilisim_ve_Dijital_Tasarim_Laboratuvari/bilisim_tasarim_genel_egitim_1.jpg",
-                    caption: "Bilişim Laboratuvarı Genel Çalışma Düzeni ve AI Sunucu Kabinleri"
+                    caption: "Dijital Tasarım Lab: 13 PC (16 GB GPU, 32 GB RAM), 6 Adet 2'li Masa, 13 Koltuk, 86\" Etkileşimli Ekran, NAS & UPS"
                 },
                 img2: {
                     src: "gorseller/01_Bilisim_ve_Dijital_Tasarim_Laboratuvari/bilisim_vr_ve_3d_modelleme_2.jpg",
-                    caption: "VR Takip Çemberi ve 3B Modelleme İstasyonları"
+                    caption: "AR/3B ve Fotogrametri İstasyonu: Fotogrametri Sinema Kamerası & Drone, AR Gözlüğü ve Yapay Zekâ Yazılım Lisansları"
                 },
                 outputs: [
                     {
-                        title: "7 Dijital Oyun",
-                        desc: "Yapay zekâ araçlarıyla geliştirilen 5–15 dakikalık oynanabilir mini strateji, macera, simülasyon ve bulmaca oyunları.",
+                        title: "6 Teknik Uzmanlık Alanı",
+                        desc: "Oyun, Dijital Uygulama & AR, Film-Video, 3B Model, 3B Animasyon (32'şer saat) ve Ortak Yeni Medya (16 saat).",
                         img: "gorseller/ciktilar/oyun_ekrani.jpg"
                     },
                     {
-                        title: "8 Tematik Dijital Sanat",
-                        desc: "Kuşatmadan fethe Aydos tarihini canlandıran projeksiyon mapping, hologram ve çok kanallı ses kompozisyonları.",
+                        title: "2×7 Dk Dijital Hikâye",
+                        desc: "Faaliyet 4.1 kapsamında 4 genç katılımcının iş gölgeleme yöntemiyle ürettiği 2 dijital hikâye kompozisyonu.",
                         img: "gorseller/ciktilar/dijital_sanat_keyframe.jpg"
                     },
                     {
-                        title: "5 AR Rekonstrüksiyon",
-                        desc: "Kalenin sur, kilise, sarnıç ve ambar kalıntıları üzerinde çalışan mobil 3B dijital tamamlama modelleri.",
-                        img: "gorseller/ciktilar/ar_kilise_rekonstruksiyon.jpg"
-                    },
-                    {
-                        title: "Mobil Keşif Uygulaması",
-                        desc: "Aydos Kalesi ziyaretçileri için 3B harita, sesli rehber ve AR kamera modülü içeren mobil uygulama.",
+                        title: "1 AR Mobil Uygulama",
+                        desc: "Faaliyet 4.2 kapsamında Kilise, Tahıl Ambarı, Yaşam Alanları, Surlar ve Su Sarnıçları için geliştirilen AR yazılımı.",
                         img: "gorseller/ciktilar/mobil_uygulama.jpg"
                     },
                     {
                         title: "Aydos Dijital Arşivi",
-                        desc: "Kalenin tüm tarihî, mimari, arkeolojik ve rölöve belgelerinin toplandığı 3B veri tabanı ve yazılım altyapısı.",
+                        desc: "2.000 tarihî, mimari ve arkeolojik belgenin sayısallaştırıldığı NAS destekli 3B arşiv ve veri tabanı.",
                         img: "gorseller/ciktilar/dijital_arsiv_arayuzu.jpg"
                     },
                     {
-                        title: "3B Varlık Kütüphanesi",
-                        desc: "Kalenin surları, kuleleri ve tarihi karakterlerinin 8K PBR kaplamalı 3B model arşivi.",
+                        title: "3B Model & Fotogrametri",
+                        desc: "Fotogrametri sinema kamerası, drone ve yapay zekâ araçlarıyla üretilen 3B model ve animasyon varlıkları.",
                         img: "gorseller/ciktilar/3d_modeller.jpg"
+                    },
+                    {
+                        title: "120 Genç Eğitim Seti",
+                        desc: "120 gencin kişi başı 88 saat (toplam 216 ders saati) eğitiminde kullanılan tasarım ve yazılım abonelikleri.",
+                        img: "gorseller/ciktilar/tasarim_eskizleri.jpg"
                     }
                 ]
             },
@@ -1106,115 +1117,115 @@
                 id: "04",
                 nameL1: "Prototipleme",
                 nameL2: "Atölyesi",
-                loc: "Recep Tayyip Erdoğan Kültür Kompleksi",
-                capacity: "15–20 Kişi • 60 m²",
+                loc: "Recep Tayyip Erdoğan Kültür-Sanat ve Spor Kompleksi",
+                capacity: "4 Adet 3B Yazıcı • 100×100 cm CNC",
                 img1: {
                     src: "gorseller/02_Prototipleme_ve_Uretim_Atolyesi/prototip_lazer_3d_ve_zanaat_1.jpg",
-                    caption: "Lazer Kesim ve 3D Baskı ile Selçuklu Ahşap Motif Üretim Masası"
+                    caption: "Dijital Fabrikasyon: 4 Adet 3B Yazıcı + 3B Tarayıcı, 100×100 cm Mini CNC, 55W CO₂ & 40W Diyot Lazer, Mikro Freze & Plotter"
                 },
                 img2: {
                     src: "gorseller/02_Prototipleme_ve_Uretim_Atolyesi/prototip_elektronik_ve_maket_2.jpg",
-                    caption: "Elektronik Lehimleme Tezgâhı ve 3D Baskı Aydos Kalıntı Maketleri"
+                    caption: "Test & Üretim Hattı: Termoform, Süblimasyon Yazıcı/Pres, Rozet Makinesi, 2 Kiosk (43\"/32\"), 2 Dizüstü, VR & Yarış Simülatörü, 65\" Ekran"
                 },
                 outputs: [
                     {
-                        title: "160 Fiziksel Prototip",
-                        desc: "Genç tasarımcıların 3D yazıcı, CNC ve zanaat araçlarıyla somutlaştırdığı test edilebilir ürün numuneleri.",
+                        title: "80 Özgün Ürün/Prototip",
+                        desc: "120 genç arasından seçilen 80 gencin 3 aşamalı jüri kritiğiyle geliştirdiği fiziksel ve dijital prototipler.",
                         img: "gorseller/ciktilar/prototip_numuneler_beyaz_fon.jpg"
                     },
                     {
-                        title: "20 Desen Ahşap Paneller",
-                        desc: "Kalenin motiflerinden türetilen lazer kesim modüler Selçuklu ahşap kafes paneller ve dekoratif ürünler.",
+                        title: "20 Desen & 16 Ürün Türü",
+                        desc: "Faaliyet 4.3: Aydos Kalesi'ne özgü 20 desen ile 16 ürün türünde tasarlanan yaratıcı ürün koleksiyonu.",
                         img: "gorseller/ciktilar/ahsap_panel_beyaz_fon.jpg"
                     },
                     {
-                        title: "3D Kalıntı Maketleri",
-                        desc: "Beyaz stüdyo fonunda izole edilmiş 3B yazıcı baskısı Aydos sur ve kule mimari ölçekli replikaları.",
+                        title: "3B Tarama & Baskı Maket",
+                        desc: "4 adet 3B yazıcı (çok renkli, geniş hacimli, çok kafalı, reçineli) ve 3B tarayıcı ile üretilen mimari replikalar.",
                         img: "gorseller/ciktilar/maket_beyaz_fon.jpg"
                     },
                     {
-                        title: "Arkeoloji Replika Kiti",
-                        desc: "Çocuk arkeoloji atölyesi için 3D yazıcıyla basılan kırık seramik ve birleştirilebilir kale taşı parçaları.",
-                        img: "gorseller/ciktilar/arkeoloji_replika_kiti_beyaz_fon.jpg"
+                        title: "500 Bez Çanta Üretimi",
+                        desc: "Proje tasarımlarından Ay 16–17 döneminde üretilen ve etkinliklerde dağıtılan 500 adet bez çanta.",
+                        img: "gorseller/ciktilar/bez_canta_beyaz_fon.jpg"
                     },
                     {
-                        title: "Fiziksel Numune Objeler",
-                        desc: "Porselen, deri, ahşap ve metalden üretilen ilk prototip koleksiyon numuneleri.",
+                        title: "Koleksiyon Numuneleri",
+                        desc: "Dolma kalem, broş, rozet, kupa, fincan, runner, kırlent, fular, şal, cüzdan, ajanda ve defter prototipleri.",
                         img: "gorseller/ciktilar/fiziksel_numune_objeler.jpg"
                     }
                 ]
             },
             {
                 id: "05",
-                nameL1: "Montaj & Ses",
-                nameL2: "Stüdyosu",
-                loc: "Recep Tayyip Erdoğan Kültür Kompleksi",
-                capacity: "4–6 Kişi • 30 m²",
+                nameL1: "Montaj Odası ve",
+                nameL2: "Ses Stüdyosu",
+                loc: "Recep Tayyip Erdoğan Kültür-Sanat ve Spor Kompleksi",
+                capacity: "Kurgu PC & 4K Monitör • Yeşil Perde",
                 img1: {
                     src: "gorseller/03_Montaj_ve_Ses_Studyosu/montaj_video_kurgu_1.jpg",
-                    caption: "Video Kurgu Süiti: Çift Ekran DaVinci Resolve ve Renk Düzenleme Masası"
+                    caption: "Montaj Odası: Kurgu PC, 4K Monitör, Prodüksiyon Masası, Gimballi Kamera, LED Işık, Teleprompter & Tripodlar"
                 },
                 img2: {
                     src: "gorseller/03_Montaj_ve_Ses_Studyosu/ses_kayit_dublaj_2.jpg",
-                    caption: "Dublaj & Kayıt Kabini: Dijital Mikser, Avid Pro Tools ve Vokal Odası"
+                    caption: "Ses & Çekim Stüdyosu: Ses Kartı, Mikrofonlar ve Kulaklıklar, Yeşil Perde ve Ürün Çekim Çadırı"
                 },
                 outputs: [
                     {
-                        title: "8 Tema Dublaj & Miks",
-                        desc: "Prensesin Aşkı ve Zorlu Bekleyiş dahil 8 tematik anlatının profesyonel seslendirme ve ses masteringi.",
+                        title: "2×7 Dk Hikâye Ses & Miks",
+                        desc: "Faaliyet 4.1 kapsamındaki 2 adet 7 dakikalık dijital hikâyenin seslendirme, müzik ve görsel-işitsel kurgusu.",
                         img: "gorseller/ciktilar/dublaj_vokal_kaydi.jpg"
                     },
                     {
-                        title: "7 Oyun SFX & Müzik",
-                        desc: "Oyun içi kılıç, sur, doğa ses efektleri ve atmosferik fon müziklerinin DAW miksajı.",
+                        title: "Film-Video & Ses Tasarımı",
+                        desc: "32 saatlik Film-Video ve Dijital Hikâye Üretimi modülü ile oyun/AR ses efektlerinin prodüksiyonu.",
                         img: "gorseller/ciktilar/oyun_sfx_ses_tasarimi.jpg"
                     },
                     {
-                        title: "160 Genç Showreel Kurgusu",
-                        desc: "DaVinci Resolve ile montajlanan genç tasarımcı video showreel ve portfolyo kurguları.",
+                        title: "80 Ürün Çekim & Video",
+                        desc: "Ürün çekim çadırı, yeşil perde ve gimballi kamera ile 80 ürünün tanıtım ve portföy çekimleri.",
                         img: "gorseller/ciktilar/showreel_video_kurgu.jpg"
                     },
                     {
-                        title: "18 Söyleşi Video Montajı",
-                        desc: "Aydos Sanat Günleri kapsamında 12 usta sanatçıyla gerçekleştirilen oturumların video arşivi.",
+                        title: "Dijital Medya İçerikleri",
+                        desc: "6 Sanat Günleri buluşması, röportajlar, kısa videolar ve proje belgesel arşivinin montajı.",
                         img: "gorseller/08_Aydos_Sanat_Gunleri_Soylesi_Salonu/sanat_gunleri_ogrenci_soylesisi_1.jpg"
                     }
                 ]
             },
             {
                 id: "06",
-                nameL1: "Seminer &",
-                nameL2: "Kritik Salonu",
-                loc: "Recep Tayyip Erdoğan Kültür Kompleksi",
-                capacity: "30–40 Kişi • 45 m²",
+                nameL1: "Eğitim ve",
+                nameL2: "Seminer Sınıfı",
+                loc: "Recep Tayyip Erdoğan Kültür-Sanat ve Spor Kompleksi",
+                capacity: "12 Katlanır Masa • 24 Sandalye",
                 img1: {
                     src: "gorseller/04_Seminer_ve_Sanat_Kritik_Salonu/seminer_ve_lisanslama_egitimi_1.jpg",
-                    caption: "Teorik Eğitim Salonu: Fikrî Mülkiyet, Lisanslama ve Tescil Dersi"
+                    caption: "Eğitim ve Seminer Sınıfı: 12 Katlanır Masa, 24 Sandalye, Kürsü, 86\" Etkileşimli Ekran, 2 Yazı Tahtası & 2 Dolap"
                 },
                 img2: {
                     src: "gorseller/04_Seminer_ve_Sanat_Kritik_Salonu/sanatci_ve_urun_kritigi_2.jpg",
-                    caption: "Sanatçı ve Tasarımcılarla Birebir Portfolyo ve Eser Kritiği"
+                    caption: "3 Aşamalı Jüri Kritiği: Belediye, Üniversite (Özyeğin & Gedik) ve Sektör Uzmanlarıyla Değerlendirme"
                 },
                 outputs: [
                     {
-                        title: "60 Lisanslı Ürün Tescili",
-                        desc: "Telif hakkı, marka veya tasarım tescili alınarak ticari kullanıma ve satışa hazır hâle getirilmiş lisans portföyü.",
+                        title: "25 Lisanslanabilir Eser",
+                        desc: "Özyeğin Üniversitesi desteğiyle fikrî mülkiyet, lisanslama ve ticarileştirme süreçlerine hazırlanan 25 ürün.",
                         img: "gorseller/ciktilar/lisansli_urun_seti_beyaz_fon.jpg"
                     },
                     {
-                        title: "160 Tasarımcı Portfolyosu",
-                        desc: "Gençlerin yaratıcı sektör istihdamında ve freelance başvurularda sunacağı profesyonel portfolyolar.",
+                        title: "120 Genç Portföy & Sertifika",
+                        desc: "10 eğitim / 216 ders saati sonunda katılım sertifikası ve profesyonel dijital portföy dosyaları.",
                         img: "gorseller/ciktilar/portfolyo_kitabi.jpg"
                     },
                     {
-                        title: "160 Eser Sunum Dosyası",
-                        desc: "Eserlerin kavramsal çıkış noktasını, görsel dilini ve hikâyesini anlatan profesyonel pitch deck sunum kartları.",
+                        title: "TÜBİTAK 1812 BiGG & Kariyer",
+                        desc: "Gedik Üniversitesi BiGG danışmanlığı ve Kariyer Merkezi / SUGİAD ile 8 gencin istihdama yönlendirilmesi.",
                         img: "gorseller/ciktilar/pitch_deck_sunum.jpg"
                     },
                     {
-                        title: "3 Aşamalı Sanatsal Kritik",
-                        desc: "Sanatçı ve tasarımcılarla yürütülen fikir, prototip ve final aşaması mentörlük değerlendirme dosyaları.",
-                        img: "gorseller/ciktilar/tasarim_eskizleri.jpg"
+                        title: "3 Aşamalı Kritik & 500 Katalog",
+                        desc: "Fikir, prototip ve nihai ürün aşamalarında 3 jüri kritiği ve 500 basılı proje kataloğu hazırlığı.",
+                        img: "gorseller/ciktilar/dijital_katalog.jpg"
                     }
                 ]
             },
@@ -1222,73 +1233,73 @@
                 id: "07",
                 nameL1: "Sanat & Tasarım",
                 nameL2: "Festival Alanı",
-                loc: "Sultanbeyli Kültür Meydanı",
-                capacity: "2.000 Katılımcı • 2 Gün",
+                loc: "Sultanbeyli Kültür Merkezleri Fuaye ve Etkinlik Alanları",
+                capacity: "2.000 Katılımcı • 2 Gün • 3 Ödül",
                 img1: {
                     src: "gorseller/07_Aydos_Sanat_ve_Tasarim_Festivali/festival_ve_tasarim_yarismasi_ana_alan_1.jpg",
-                    caption: "Festival Ana Meydanı: Dev LED Sahne, Tasarım Stantları ve Kostümlü Figürler"
+                    caption: "2 Günlük Festival (Ay 17–18): Yarışma (UDGD Jürisi & 3 Ödül), Sergi, Söyleşi ve Atölye Programları"
                 },
                 img2: {
                     src: "gorseller/07_Aydos_Sanat_ve_Tasarim_Festivali/arkeoloji_ve_yaratici_cocuk_atolyesi_2.jpg",
-                    caption: "Çocuk Arkeoloji Atölyesi: Kum Havuzunda Simülasyon Kazı ve 3D Parça Tamamlama"
+                    caption: "Yaratıcı Sanat Atölyeleri (Ay 6–16): 3 Farklı Temada Toplam 500 Katılımcı ile Uygulamalı Atölyeler"
                 },
                 outputs: [
                     {
-                        title: "Tasarım Yarışması Ödülleri",
-                        desc: "Festival kapsamında düzenlenen Aydos Tasarım Yarışması'nda ödüllendirilen ve sergilenen genç eserleri.",
+                        title: "Yarışma & 3 Ödül (UDGD)",
+                        desc: "UDGD jüri üyeliği ve Yunt Sanat Galerisi kürasyonuyla düzenlenen yarışmada 3 ödül.",
                         img: "gorseller/ciktilar/yarisma_odul_kupa.jpg"
                     },
                     {
-                        title: "Çocuk Arkeoloji Kazı Kiti",
-                        desc: "Festivalde çocukların kum havuzunda kazarak birleştirdiği 3D replika buluntu parçaları.",
+                        title: "3 Tema Atölye (500 Kişi)",
+                        desc: "Ay 6–16 arasında Yunt Sanat Galerisi desteğiyle 3 farklı temada 500 katılımcılı yaratıcı atölyeler.",
                         img: "gorseller/07_Aydos_Sanat_ve_Tasarim_Festivali/arkeoloji_ve_yaratici_cocuk_atolyesi_2.jpg"
                     },
                     {
-                        title: "Hazine Avı Parkuru",
-                        desc: "Gençlerin kalenin çevresinde ipuçlarıyla keşif yaptığı açık hava hazine avı rotası.",
-                        img: "gorseller/ciktilar/hazine_avi_parkuru.jpg"
+                        title: "2.000 Kişilik Festival & Sergi",
+                        desc: "2 günlük festivalde 80 gencin dijital ve fiziksel ürünlerinin sergilenmesi ve 500 bez çanta/katalog dağıtımı.",
+                        img: "gorseller/ciktilar/dijital_katalog.jpg"
                     },
                     {
-                        title: "Kostümlü Oyun Figürleri",
-                        desc: "Oyun karakterlerinin tasarımlarından dikilen fiziksel etkinlik kostümleri ve canlı performans.",
-                        img: "gorseller/ciktilar/kostumlu_karakterler.jpg"
+                        title: "25 İyi Uygulama Ziyareti",
+                        desc: "Dream Games, XMAM, Miniatürk, İBB Dijital Deneyim Merkezi ve Galata Kulesi başta 25 sektör ziyareti.",
+                        img: "gorseller/ciktilar/hazine_avi_parkuru.jpg"
                     }
                 ]
             },
             {
                 id: "08",
-                nameL1: "Sanat Günleri",
-                nameL2: "Söyleşi Salonu",
-                loc: "Sultanbeyli Kültür Merkezi Amfisi",
-                capacity: "100–200 Kişi • 6 Günlük",
+                nameL1: "Proje Ofisi &",
+                nameL2: "Sanat Günleri",
+                loc: "Kompleks Proje Ofisi & Kültür Merkezi Salonu",
+                capacity: "6 Sanat Günleri × 2 Oturum • 14 Faaliyet",
                 img1: {
                     src: "gorseller/08_Aydos_Sanat_Gunleri_Soylesi_Salonu/sanat_gunleri_ogrenci_soylesisi_1.jpg",
-                    caption: "Öğrenci Masterclass: Usta Sanatçı ve Küratör ile Genç Tasarımcılar Buluşması"
+                    caption: "6 Aydos Sanat Günleri (Ay 3–13): 1. Oturum Eğitim Alan Gençlere, 2. Oturum Başvuruyla Halka Açık"
                 },
                 img2: {
                     src: "gorseller/08_Aydos_Sanat_Gunleri_Soylesi_Salonu/halka_acik_guncel_sanat_paneli_2.jpg",
-                    caption: "Halka Açık Konferans: Kültür Merkezinde 'Sanat, Teknoloji ve Kültürel Miras' Paneli"
+                    caption: "Aydos Sanat Platformu & Proje Ofisi: 3 L Masa, 3 Koltuk, 6 Kişilik Toplantı Masası, 4 Dolap, 5 Dizüstü, 1 Yazıcı"
                 },
                 outputs: [
                     {
                         title: "Aydos Sanat Platformu",
-                        desc: "İlçedeki yerel sanatçıları, tasarımcıları ve gençleri buluşturan kalıcı organizasyon ağı ve veri tabanı.",
+                        desc: "Yunt Sanat Galerisi iş birliğiyle sanatçı, tasarımcı ve kurumları buluşturan kalıcı yerel ekosistem ağı.",
                         img: "gorseller/ciktilar/sanat_toplulugu_agi.jpg"
                     },
                     {
-                        title: "18 Sanat Söyleşisi Kaydı",
-                        desc: "12 usta sanatçı ve küratörle gerçekleştirilen masterclass ve halka açık oturumların video arşivi.",
+                        title: "6 Sanat Günleri (12 Oturum)",
+                        desc: "İki ayda bir düzenlenen 6 buluşmada sabah gençlere, öğleden sonra halka açık toplam 12 oturum.",
                         img: "gorseller/08_Aydos_Sanat_Gunleri_Soylesi_Salonu/halka_acik_guncel_sanat_paneli_2.jpg"
                     },
                     {
-                        title: "Dijital Proje Kataloğu",
-                        desc: "Projede üretilen seçili 300 tasarım ve 160 prototipin yer aldığı kapsamlı dijital e-katalog.",
-                        img: "gorseller/ciktilar/dijital_katalog.jpg"
+                        title: "14 Yaygınlaştırma Faaliyeti",
+                        desc: "6 Sanat Günleri, 3 atölye, 1 açılış & 1 kapanış toplantısı, 1 geçici + 1 kalıcı sergi ve 1 festival.",
+                        img: "gorseller/ciktilar/yillik_sanat_programi.jpg"
                     },
                     {
-                        title: "Yıllık Sanat Programı",
-                        desc: "Kalenin ve merkezin proje sonrasında da aktif kültür odağı olarak işlemesini sağlayan yıllık program kitapçığı.",
-                        img: "gorseller/ciktilar/yillik_sanat_programi.jpg"
+                        title: "10 Kurumsal İş Birliği",
+                        desc: "3 ortak (İl Kültür ve Turizm Müd., Gedik Üni., Özyeğin Üni.), 4 iştirakçi (MEM, SUGİAD, UDGD, Yunt) ve 3 iş gölgeleme firması.",
+                        img: "gorseller/ciktilar/pitch_deck_sunum.jpg"
                     }
                 ]
             }
@@ -1367,7 +1378,7 @@
             document.getElementById("cur-outputs-grid").innerHTML = s.outputs.map((out, i) => `
                 <div class="output-grid-card" onclick="openOutputModalByIndex(${selectedSpaceIdx}, ${i})">
                     <img src="${out.img}" alt="${out.title}">
-                    <h4 class="text-xs font-bold text-white mt-1.5 leading-tight truncate">${out.title}</h4>
+                    <h4 class="text-xs font-bold text-white mt-1.5 leading-tight line-clamp-2">${out.title}</h4>
                     <span class="text-[10px] text-slate-400 mt-0.5 truncate">${s.nameL2}</span>
                 </div>
             `).join('');
@@ -1378,7 +1389,7 @@
             updateSpaceView();
         }
 
-                        // MEKÂN ANA GÖRSELİ TAM EKRAN AÇMA
+        // MEKÂN ANA GÖRSELİ TAM EKRAN AÇMA
         function openHeroSplit() {
             const s = darkKioskSpaces[selectedSpaceIdx];
             const data = s[selectedImgKey];
@@ -1390,7 +1401,7 @@
             modal.style.display = "flex";
         }
 
-                function closeSpaceModal(e) {
+        function closeSpaceModal(e) {
             if (e && e.target && e.target.id === "space-modal-img") {
                 return;
             }
